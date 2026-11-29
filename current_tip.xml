@@ -2,7 +2,7 @@
 <rss version="2.0">
 <channel>
 <item>
-<title>Блаженны использующие Pydantic для validation — не пиши свои validators.</title>
+<title>Не открывай debug endpoints в production — /actuator, /debug, /console — отключи.</title>
 </item>
 </channel>
 </rss>
