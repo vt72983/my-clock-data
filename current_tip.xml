@@ -2,7 +2,7 @@
 <rss version="2.0">
 <channel>
 <item>
-<title>Блаженны признающие свои ошибки быстро — ибо медленное признание умножает ущерб.</title>
+<title>Говорю вам: functools.lru_cache — это мемоизация одной строкой.</title>
 </item>
 </channel>
 </rss>
