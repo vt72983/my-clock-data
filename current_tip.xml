@@ -2,7 +2,7 @@
 <rss version="2.0">
 <channel>
 <item>
-<title>Говорю вам: write-ahead log — основа многих баз данных и distributed систем.</title>
+<title>Истинно: connection pooling — это экономия на создании соединений. Создание дорого.</title>
 </item>
 </channel>
 </rss>
