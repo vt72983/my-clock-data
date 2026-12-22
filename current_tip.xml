@@ -2,7 +2,7 @@
 <rss version="2.0">
 <channel>
 <item>
-<title>Истинно: connection pooling — это экономия на создании соединений. Создание дорого.</title>
+<title>Не строй distributed system без понимания fallacies of distributed computing.</title>
 </item>
 </channel>
 </rss>
